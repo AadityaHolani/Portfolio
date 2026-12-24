@@ -324,6 +324,38 @@ def scene_schindler():
     studio((0.3, -11.5, 3.3), (0.25, 0, 1.28), 70, (1700, 1150))
 
 
+def scene_education():
+    k = kit()
+    cloth, gold = mat('cloth', '#17181f', 0.8, grain=(60, 0.15, 0.08)), mat('gold', '#e2a93b', 0.24, 1.0)
+    maroon, cord = mat('maroon', '#8a2b3a', 0.6), mat('cord', '#e2a93b', 0.55)
+    g = group((-0.55, 0.2, 0), 24)
+    cyl(0.98, 0.72, (0, 0, 0.36), cloth, g, bevel=0.06)
+    b = group((0, 0, 0.8), 0, 7, g)
+    box((2.75, 2.75, 0.07), (0, 0, 0), cloth, b, 0.02)
+    cyl(0.1, 0.07, (0, 0, 0.06), k['dark'], b, bevel=0.03)
+    box((0.035, 1.42, 0.03), (0, -0.7, 0.05), cord, b, 0.012)                # tassel cord, over the front edge
+    box((0.035, 0.035, 0.2), (0, -1.4, -0.05), cord, b, 0.012)
+    cyl(0.07, 0.1, (0, -1.4, -0.19), gold, b, bevel=0.02)
+    cyl(0.09, 0.3, (0, -1.4, -0.37), cord, b, bevel=0.03)
+    m = group((1.95, -1.05, 0.06), -14)                                      # the medal and its ribbon
+    cyl(0.62, 0.1, (0, 0, 0), gold, m, bevel=0.03, verts=96)
+    cyl(0.5, 0.03, (0, 0, 0.055), mat('gold2', '#c98d25', 0.35, 1.0), m, bevel=0.01, verts=96)
+    for i in range(5):
+        a = math.pi / 2 + i * 2 * math.pi / 5
+        bpy.ops.mesh.primitive_cone_add(vertices=3, radius1=0.13, radius2=0.0, depth=0.3, location=(0.19 * math.cos(a), 0.19 * math.sin(a), 0.075), rotation=(0, math.pi / 2, a), scale=(0.35, 1, 1))
+        finish(bpy.context.object, gold, m)
+    cyl(0.09, 0.05, (0, 0.68, 0), gold, m, bevel=0.02)
+    for x, turn in ((-0.27, 24), (0.27, -24)):
+        r = group((x, 1.2, -0.02), turn, 0, m)
+        box((0.36, 1.15, 0.03), (0, 0, 0), maroon, r, 0.012)
+        box((0.07, 1.151, 0.032), (0, 0, 0.001), k['pale'], r, 0)
+    d = group((-0.15, -2.1, 0.2), -9)                                        # the rolled degree
+    cyl(0.2, 2.1, (0, 0, 0), k['pale'], d, (0, math.pi / 2, 0), 0.01)
+    cyl(0.13, 2.12, (0, 0, 0), mat('hollow', '#a9abb0', 0.8), d, (0, math.pi / 2, 0), 0)
+    cyl(0.212, 0.2, (0, 0, 0), maroon, d, (0, math.pi / 2, 0), 0.01)
+    studio((0.3, -11.0, 6.0), (0.25, -0.25, 0.45), 76, (1700, 1150))
+
+
 SCENES = {n[6:]: f for n, f in list(globals().items()) if n.startswith('scene_')}
 OUT.mkdir(parents=True, exist_ok=True)
 for name in args[2:] or SCENES:
