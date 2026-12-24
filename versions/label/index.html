@@ -10,14 +10,14 @@
 <meta property="og:url" content="https://aadityaholani.com/">
 <meta property="og:site_name" content="Aaditya Holani">
 <meta property="og:title" content="Aaditya Holani, Supply Chain">
-<meta property="og:description" content="Supply chain consultant at OMP. 25% higher user adoption, 99% fill rate, $2.5M saved a year.">
+<meta property="og:description" content="Supply chain consultant at OMP. 99% fill rate, $2.5M saved a year, 13 service parts launched on schedule.">
 <meta property="og:image" content="https://aadityaholani.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Aaditya Holani, supply chain consultant at OMP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aaditya Holani, Supply Chain">
-<meta name="twitter:description" content="Supply chain consultant at OMP. 25% higher user adoption, 99% fill rate, $2.5M saved a year.">
+<meta name="twitter:description" content="Supply chain consultant at OMP. 99% fill rate, $2.5M saved a year, 13 service parts launched on schedule.">
 <meta name="twitter:image" content="https://aadityaholani.com/img/og.jpg">
 <meta name="theme-color" content="#1a2039">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f3f1ec'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Impact,Arial Narrow,sans-serif' font-size='34' fill='%2312131a'%3EAH%3C/text%3E%3C/svg%3E">
@@ -72,7 +72,7 @@
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
   .wrap { padding-left: max(var(--margin), env(safe-area-inset-left, 0px)); padding-right: max(var(--margin), env(safe-area-inset-right, 0px)); }
   .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(16px, 2vw, 32px); }
-  .d { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.86; }
+  .d { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1.02; }
   .sec-h { font-size: var(--s-head); }
   .tab-num { font-variant-numeric: tabular-nums; }
 
@@ -105,7 +105,7 @@
 
   /* Hero: the shipping label */
   .hero { position: relative; padding-top: 150px; overflow: clip; }
-  .hero__box { position: absolute; z-index: 0; left: calc(50% + 280px); top: 210px; width: clamp(300px, calc(50vw - 300px), 480px); pointer-events: none; }
+  .hero__box { position: absolute; z-index: 0; left: calc(50% + 268px); top: 170px; width: clamp(330px, calc(50vw - 235px), 640px); pointer-events: none; }
   @media (max-width: 1179px) { .hero__box { display: none; } }
   .hero__box img, .visit__pic img { width: 100%; height: auto; }
   .label {
@@ -116,7 +116,7 @@
   .label__route { padding-top: 20px; border-top: 8px solid var(--ink); display: grid; grid-template-columns: 1fr 1fr; gap: 24px; font-size: var(--s-small); line-height: 1.4; }
   .label__route b, .label__meta dt { display: block; font-weight: 600; }
   .label__route span { font-size: var(--s-body); }
-  .label h1 { font-size: 26.5cqi; line-height: 0.84; letter-spacing: -0.005em; }
+  .label h1 { font-size: 29cqi; line-height: 0.98; letter-spacing: -0.005em; }
   .label h1 .line { display: block; overflow: clip; padding-bottom: 0.03em; }
   .label h1 .line > span { display: block; }
   .label .lead { font-size: var(--s-lead); line-height: 1.3; max-width: 28ch; text-wrap: pretty; }
@@ -148,8 +148,8 @@
   .tab h3 { font-family: var(--display); font-weight: 400; font-size: var(--s-lead); text-transform: uppercase; line-height: 1; }
   .folder__cat { align-self: center; font-size: var(--s-small); font-weight: 600; text-align: right; }
   .folder__body { padding-block: 40px 56px; row-gap: 32px; }
-  .plate { position: relative; grid-column: 1 / 8; aspect-ratio: 16 / 10; background: color-mix(in srgb, var(--band) 88%, var(--fg)); overflow: hidden; border-radius: var(--radius); }
-  .plate img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; object-position: center; }
+  .plate { grid-column: 1 / 9; align-self: center; margin-left: calc(-0.5 * var(--margin)); }
+  .plate img { width: 100%; height: auto; }
   .folder__copy { grid-column: 9 / 13; display: grid; align-content: start; gap: 28px; }
   .folder__copy p { max-width: 42ch; }
   .fig b { display: block; font-family: var(--display); font-weight: 400; font-size: var(--s-head); line-height: 0.9; }
@@ -166,10 +166,10 @@
   }
   @media (max-width: 899px) {
     .plate, .folder__copy { grid-column: 1 / -1; }
-    .plate { aspect-ratio: 4 / 3; }
+    .plate { margin-inline: calc(-0.5 * var(--margin)); }
     .folder__body { padding-block: 20px 40px; }
     .folder__strip { height: auto; flex-direction: column; align-items: flex-start; gap: 8px; padding-top: 10px; }
-    .tab { min-width: 0; height: 44px; margin-top: 0; padding-right: 44px; }
+    .tab { align-self: flex-start; min-width: 0; height: 44px; margin-top: 0; padding-right: 44px; }
     .folder__cat { align-self: flex-start; text-align: left; }
   }
 
@@ -296,7 +296,7 @@
 
   /* Contact: the card on a picture */
   .visit { position: relative; margin-top: var(--gap); min-height: max(100svh, 760px); background: var(--surface); overflow: hidden; }
-  .visit__pic { position: absolute; left: var(--margin); top: 50%; width: min(46vw, 640px); translate: 0 -50%; pointer-events: none; }
+  .visit__pic { position: absolute; left: var(--margin); top: 50%; width: min(58vw, 920px); translate: 0 -50%; pointer-events: none; }
   .visit__card {
     position: absolute; top: 60px; right: max(var(--margin), env(safe-area-inset-right, 0px)); width: 400px; background: var(--paper); color: var(--ink);
     padding: 32px 32px 0; border-radius: 8px; display: grid; gap: 20px; overflow: hidden;
@@ -364,7 +364,7 @@
       <a class="btn" href="mailto:aaditya.holani@gmail.com?subject=Hello%20Aaditya">Email me</a>
     </header>
 
-    <div class="hero__box" id="hero-box" aria-hidden="true"><img src="img/label/box.webp" alt="" width="1040" height="980"></div>
+    <div class="hero__box" id="hero-box" aria-hidden="true"><img src="img/label/box.webp" alt="" width="1500" height="1300"></div>
 
     <article class="label" aria-labelledby="name">
       <h1 class="d" id="name"><span class="line"><span style="--l:0">Aaditya</span></span><span class="line"><span style="--l:1">Holani</span></span></h1>
@@ -392,30 +392,30 @@
       <article class="folder" style="--i:0" aria-labelledby="omp-h">
         <div class="folder__strip wrap"><div class="tab"><h3 id="omp-h">OMP</h3></div><p class="folder__cat">Supply chain consultant, Sep 2024 to now</p></div>
         <div class="folder__body grid wrap">
-          <figure class="plate" data-in><img src="img/label/omp.webp" alt="A monitor showing the S&amp;OP backlog for Mars Petcare: 45 user stories with the 15 shipped first highlighted, and user adoption up 25%" width="1080" height="804" loading="lazy"></figure>
+          <figure class="plate" data-in><img src="img/label/omp.webp" alt="A monitor showing a two-year supply plan beside a kraft bag of pet food: 45 requirements as user stories, 15 features put first, and 100% of test defects closed before launch" width="1700" height="1150" loading="lazy"></figure>
           <div class="folder__copy">
-            <p data-in style="--d:1">I deliver sales and operations planning for Mars Petcare, from requirements to go-live. I turned stakeholder asks into more than 45 user stories, ranked them, and shipped the 15 that mattered most first.</p>
-            <p class="fig" data-in style="--d:2"><b data-count="25" data-suffix="%">25%</b><span>higher user adoption after the 15 high-impact features went live.</span></p>
+            <p data-in style="--d:1">I took over a planning system for a global pet care manufacturer mid-project and led 3 consultants through go-live. It models supply and capacity two years ahead, and the client uses it to decide capacity investments and vendor contracts.</p>
+            <p class="fig" data-in style="--d:2"><b data-count="100" data-suffix="%">100%</b><span>of customer acceptance-testing defects closed before launch.</span></p>
             <ul class="more" data-in style="--d:3">
-              <li><b>20%</b><span>faster time to market</span></li>
-              <li><b>45+</b><span>user stories from stakeholder requirements</span></li>
-              <li><b>30%</b><span>faster onboarding across 8 client sessions</span></li>
+              <li><b>45+</b><span>client requirements turned into user stories</span></li>
+              <li><b>15</b><span>features put first, by customer value and feasibility</span></li>
+              <li><b>5 of 5</b><span>planning improvements on schedule for a global food manufacturer</span></li>
             </ul>
           </div>
         </div>
       </article>
 
       <article class="folder" style="--i:1" aria-labelledby="fl-h">
-        <div class="folder__strip wrap"><div class="tab"><h3 id="fl-h">Formlabs</h3></div><p class="folder__cat">Supply chain program manager, May 2023 to Apr 2024</p></div>
+        <div class="folder__strip wrap"><div class="tab"><h3 id="fl-h">Formlabs</h3></div><p class="folder__cat">Supply chain program manager (co-op), May 2023 to Apr 2024</p></div>
         <div class="folder__body grid wrap">
-          <figure class="plate" data-in><img src="img/label/formlabs.webp" alt="An orange resin 3D printer beside a bin of replacement parts labelled with a 99% fill rate" width="1120" height="720" loading="lazy"></figure>
+          <figure class="plate" data-in><img src="img/label/formlabs.webp" alt="A resin 3D printer with an amber cover beside a bin of replacement parts labelled 99% fill rate, 217 SKUs" width="1700" height="1150" loading="lazy"></figure>
           <div class="folder__copy">
-            <p data-in style="--d:1">I ran the replacement parts program end to end: quoting parts across more than one vendor, landing 13 critical service parts on time, and tracking how the program performed in Looker Studio.</p>
+            <p data-in style="--d:1">I managed 217 replacement parts with SQL and Looker Studio dashboards, launched new ones with suppliers, service engineering and design, and led the rollout of a demand planning tool that automated planning and buying for half of all SKUs.</p>
             <p class="fig" data-in style="--d:2"><b data-count="99" data-suffix="%">99%</b><span>fill rate on replacement parts, with $240k of excess stock avoided.</span></p>
             <ul class="more" data-in style="--d:3">
-              <li><b>$300k</b><span>saved bringing 13 service parts in on time</span></li>
-              <li><b>$200k</b><span>in cost-downs from multi-vendor quotes</span></li>
-              <li><b>18%</b><span>more effective program, measured in Looker Studio</span></li>
+              <li><b>$300k</b><span>saved launching 13 new service parts on schedule</span></li>
+              <li><b>$200k</b><span>cut from high-volume SKUs, negotiating with 3 suppliers</span></li>
+              <li><b>20%</b><span>faster repair turnaround, from a study of 1,200 printers</span></li>
             </ul>
           </div>
         </div>
@@ -424,14 +424,14 @@
       <article class="folder" style="--i:2" aria-labelledby="dl-h">
         <div class="folder__strip wrap"><div class="tab"><h3 id="dl-h">Deloitte</h3></div><p class="folder__cat">Product analyst, Jul 2021 to Jul 2022</p></div>
         <div class="folder__body grid wrap">
-          <figure class="plate" data-in><img src="img/label/deloitte.webp" alt="A laptop open on a signed contract, showing a cycle time of 5 days, down from 40" width="1360" height="744" loading="lazy"></figure>
+          <figure class="plate" data-in><img src="img/label/deloitte.webp" alt="A laptop open on a signed contract that took 5 days to sign, down from 40, with a pen beside it" width="1700" height="1150" loading="lazy"></figure>
           <div class="folder__copy">
-            <p data-in style="--d:1">I rolled out Salesforce CPQ and DocuSign CLM for clients, putting quoting and contract signing into one flow. A contract that took 40 days to close took 5.</p>
+            <p data-in style="--d:1">With the engagement team, I implemented DocuSign contract management and configured Salesforce CPQ pricing rules that generate quotes automatically. A contract that took 40 days to close took 5.</p>
             <p class="fig" data-in style="--d:2"><b data-count="2.5" data-prefix="$" data-suffix="M" data-dec="1">$2.5M</b><span>saved a year by cutting contract cycle time from 40 days to 5.</span></p>
             <ul class="more" data-in style="--d:3">
-              <li><b>30%</b><span>fewer costly order errors</span></li>
-              <li><b>25%</b><span>more cross-selling through product bundles</span></li>
-              <li><b>15%</b><span>of man-hours saved across QA and UAT</span></li>
+              <li><b>30%</b><span>fewer order inaccuracies</span></li>
+              <li><b>5</b><span>sprints delivered on time</span></li>
+              <li><b>8</b><span>blockers cleared along the way</span></li>
             </ul>
           </div>
         </div>
@@ -440,14 +440,14 @@
       <article class="folder" style="--i:3" aria-labelledby="sc-h">
         <div class="folder__strip wrap"><div class="tab"><h3 id="sc-h">Schindler</h3></div><p class="folder__cat">Data analyst intern, Jun to Jul 2020</p></div>
         <div class="folder__body grid wrap">
-          <figure class="plate" data-in><img src="img/label/schindler.webp" alt="A tablet showing a service renewals dashboard: renewals up 25%, $50k of revenue in a month, lead attrition down 15%" width="1080" height="800" loading="lazy"></figure>
+          <figure class="plate" data-in><img src="img/label/schindler.webp" alt="A tablet showing service renewals up 25%, $50k in one month and lead attrition down 15%, beside a steel lift call panel" width="1700" height="1150" loading="lazy"></figure>
           <div class="folder__copy">
-            <p data-in style="--d:1">I read elevator service data for the early signs that a customer was about to cancel their maintenance contract, and mapped service across three regions in dashboards.</p>
+            <p data-in style="--d:1">I read elevator service data for the early signs that a customer was about to cancel their maintenance contract, and pulled customer feedback from 5 databases to show why leads were being lost.</p>
             <p class="fig" data-in style="--d:2"><b data-count="50" data-prefix="$" data-suffix="k">$50k</b><span>in revenue in one month from the renewal analysis.</span></p>
             <ul class="more" data-in style="--d:3">
               <li><b>25%</b><span>more contract renewals</span></li>
               <li><b>15%</b><span>less lead attrition</span></li>
-              <li><b>3</b><span>regions mapped in service dashboards</span></li>
+              <li><b>5</b><span>databases of customer feedback brought together</span></li>
             </ul>
           </div>
         </div>
@@ -468,9 +468,9 @@
       <h4>Deloitte</h4>
       <p class="row" style="--r:0"><span>Contract cycle, 40 days to 5 (a year)</span><span class="leader"></span><span class="v">$2,500,000</span></p>
       <h4>Formlabs</h4>
-      <p class="row" style="--r:1"><span>13 service parts in on time</span><span class="leader"></span><span class="v">$300,000</span></p>
+      <p class="row" style="--r:1"><span>13 service parts on schedule</span><span class="leader"></span><span class="v">$300,000</span></p>
       <p class="row" style="--r:2"><span>Excess stock avoided</span><span class="leader"></span><span class="v">$240,000</span></p>
-      <p class="row" style="--r:3"><span>Multi-vendor cost-downs</span><span class="leader"></span><span class="v">$200,000</span></p>
+      <p class="row" style="--r:3"><span>Supplier price cuts</span><span class="leader"></span><span class="v">$200,000</span></p>
       <h4>Schindler</h4>
       <p class="row" style="--r:4"><span>Renewal revenue, one month</span><span class="leader"></span><span class="v">$50,000</span></p>
       <p class="row row--total" style="--r:5"><span>Total</span><span class="leader"></span><span class="v">$3,290,000</span></p>
@@ -486,8 +486,8 @@
       <table>
         <thead><tr><th scope="col">Role</th><th scope="col">What I'd own</th><th scope="col">Proof on file</th></tr></thead>
         <tbody>
-          <tr><td><b>S&amp;OP and planning</b></td><td>Turning what planners and leaders need into a plan the system can run, then getting people to use it.</td><td>25% higher adoption of S&amp;OP at OMP for Mars Petcare</td></tr>
-          <tr><td><b>Inventory and service parts</b></td><td>Setting stock so the shelf stays full without cash piling up on it, with more than one vendor in play.</td><td>99% fill rate and $240k of excess avoided at Formlabs</td></tr>
+          <tr><td><b>S&amp;OP and planning</b></td><td>Turning what planners and leaders need into a plan the system can run, then getting people to use it.</td><td>A two-year supply and capacity planning system, live at a global pet care manufacturer</td></tr>
+          <tr><td><b>Inventory and service parts</b></td><td>Setting stock so the shelf stays full without cash piling up on it, with more than one vendor in play.</td><td>99% fill rate across 217 SKUs, with $240k less excess stock, at Formlabs</td></tr>
           <tr><td><b>Order-to-contract systems</b></td><td>Rolling out quoting and contract tools so orders stop waiting on paperwork.</td><td>Contract cycle cut from 40 days to 5, $2.5M a year, at Deloitte</td></tr>
           <tr><td><b>Supply chain analytics</b></td><td>Finding the signal in operational data with Python, SQL and BigQuery, and putting it in front of the people who act on it.</td><td>$50k of renewal revenue in a month at Schindler</td></tr>
         </tbody>
@@ -532,8 +532,8 @@
         <h2 id="letter-h">Dear hiring team,</h2>
         <p>I started in Nagpur, the city with India's Zero Mile stone at its centre, studying mechanical engineering at VNIT. Somewhere along the way I ended up planning how things move.</p>
         <p>At Schindler I read service data to find which contracts were about to cancel. At Deloitte I helped take a contract from 40 days to sign down to 5.</p>
-        <p>Then a master's in industrial engineering at Texas A&amp;M, finished with a 4.0, and a year at Formlabs keeping replacement parts on the shelf 99% of the time.</p>
-        <p>Now I'm at OMP in Atlanta, putting sales and operations planning live for Mars Petcare. I'm looking for my next supply chain or S&amp;OP role, where the plan has to hold up in the warehouse.</p>
+        <p>Then a master's in industrial engineering at Texas A&amp;M, finished with a 4.0, with a year-long co-op at Formlabs keeping replacement parts on the shelf 99% of the time.</p>
+        <p>Now I'm at OMP in Atlanta, taking supply planning systems live for global manufacturers. I'm looking for my next supply chain or S&amp;OP role, where the plan has to hold up in the warehouse.</p>
         <p class="sign">Aaditya Holani</p>
         <span>Supply chain consultant, OMP</span>
       </div>
@@ -552,12 +552,12 @@
     <div class="deck-wrap">
       <div class="deck-stage">
         <div class="deck" id="deck">
-          <article class="card"><span class="spine" aria-hidden="true">Texas A&amp;M</span><h3>MS Industrial Engineering</h3><p>Texas A&amp;M University, College Station. A 4.0 GPA and the Academic Excellence Medal; project on predicting mask-wearing during COVID-19 with lasso regression.</p><footer><span>Aug 2024</span><span>Texas</span></footer></article>
-          <article class="card"><span class="spine" aria-hidden="true">VNIT Nagpur</span><h3>BTech Mechanical Engineering</h3><p>Visvesvaraya National Institute of Technology, Nagpur. Graduated with a GPA of 8.31 out of 10.</p><footer><span>May 2021</span><span>Nagpur</span></footer></article>
-          <article class="card"><span class="spine" aria-hidden="true">Data</span><h3>Data analysis</h3><p>Python with pandas, NumPy and scikit-learn; SQL, R, Minitab and advanced Excel.</p><footer><span>Daily</span><span>Toolkit</span></footer></article>
-          <article class="card"><span class="spine" aria-hidden="true">Platforms</span><h3>Planning platforms</h3><p>OMP, NetSuite, BigQuery, Salesforce, Netstock, Coupa and SAP.</p><footer><span>Daily</span><span>Toolkit</span></footer></article>
-          <article class="card"><span class="spine" aria-hidden="true">Projects</span><h3>Product and projects</h3><p>Asana and Jira, run in Agile and Scrum teams, from requirements to user stories to go-live.</p><footer><span>Weekly</span><span>Toolkit</span></footer></article>
-          <article class="card"><span class="spine" aria-hidden="true">Strengths</span><h3>Strengths</h3><p>Optimization, business analysis, supply chain management and leading across teams.</p><footer><span>Always</span><span>Toolkit</span></footer></article>
+          <article class="card"><span class="spine" aria-hidden="true">Texas A&amp;M</span><h3>MS Industrial Engineering</h3><p>Texas A&amp;M University, College Station. Data science concentration, a 4.0 GPA and the Academic Excellence Medal.</p><footer><span>Aug 2024</span><span>Texas</span></footer></article>
+          <article class="card"><span class="spine" aria-hidden="true">VNIT Nagpur</span><h3>BTech Mechanical Engineering</h3><p>Visvesvaraya National Institute of Technology, Nagpur.</p><footer><span>May 2021</span><span>Nagpur</span></footer></article>
+          <article class="card"><span class="spine" aria-hidden="true">Data</span><h3>Data analysis</h3><p>SQL, Python with pandas and NumPy, Looker Studio and advanced Excel.</p><footer><span>Analytics</span><span>Toolkit</span></footer></article>
+          <article class="card"><span class="spine" aria-hidden="true">Platforms</span><h3>Planning platforms</h3><p>OMP, NetSuite, BigQuery, Salesforce, Netstock, Coupa and SAP.</p><footer><span>Systems</span><span>Toolkit</span></footer></article>
+          <article class="card"><span class="spine" aria-hidden="true">Projects</span><h3>Product and projects</h3><p>Asana and Jira, run in Agile and Scrum teams, from requirements to acceptance testing to go-live.</p><footer><span>Methods</span><span>Toolkit</span></footer></article>
+          <article class="card"><span class="spine" aria-hidden="true">Supply</span><h3>Supply chain</h3><p>Supply, demand and capacity planning, S&amp;OP, service parts, new product introduction, strategic sourcing and landed cost.</p><footer><span>Craft</span><span>Toolkit</span></footer></article>
         </div>
         <p class="deck-foot" data-in>Two degrees and four sets of tools: engineering first, then the systems that keep stock honest.</p>
       </div>
@@ -565,7 +565,7 @@
   </section>
 
   <section class="visit" id="contact" aria-labelledby="ct-h">
-    <div class="visit__pic" id="visit-pic" aria-hidden="true"><img src="img/label/box.webp" alt="" width="1040" height="980" loading="lazy"></div>
+    <div class="visit__pic" id="visit-pic" aria-hidden="true"><img src="img/label/box.webp" alt="" width="1500" height="1300" loading="lazy"></div>
     <div class="visit__card" data-in>
       <h2 class="d" id="ct-h">Get in touch</h2>
       <address>Atlanta, Georgia<br>United States, Eastern time</address>
@@ -594,7 +594,7 @@
         <a class="link" href="https://github.com/AadityaHolani">GitHub</a>
         <span>Atlanta, Georgia</span>
       </div>
-      <p class="imprint">© 2026 Aaditya Holani. Photographs are illustrative, made with Figma AI.</p>
+      <p class="imprint">© 2026 Aaditya Holani. Pictures are illustrative 3D renders; the stamp was made with Figma AI.</p>
     </div>
   </div>
 </footer>

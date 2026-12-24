@@ -14,7 +14,7 @@ Static HTML and CSS with a little vanilla JavaScript: no build step and no depen
 | `versions/route/` | The career drawn as a supply route in a sticky sidebar. |
 | `scripts/use-version.sh` | Chooses which version `site/` hosts. |
 
-The still-life photographs are illustrative and were generated with Figma AI.
+The still-life photographs are illustrative and were generated with Figma AI. The label version uses its own 3D stills instead, rendered from `versions/label/art/` with Blender (`render.py`, then `export.py`).
 
 ## Choose which version is live
 
