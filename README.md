@@ -11,7 +11,7 @@ Static HTML and CSS with a little vanilla JavaScript: no build step and no depen
 | `site/` | What gets hosted: the live page plus the shared images, `robots.txt` and `sitemap.xml`. Its `index.html` is a copy of one version below. |
 | `versions/chapters-3d/` | Clean colour chapters, each with one 3D still life, counting figures and a results ticker. Live now. |
 | `versions/chapters/` | Muted colour chapters with still-life photography, counting figures and a results ticker. The previous live design. |
-| `versions/label/` | The career as shipping paperwork: a shipping-label hero (Nagpur to Atlanta), job folders, a packing slip that adds up the results, a "Hire me for" bill of lading, a live service-level calculator, a cover letter, and the back of the label as the footer. |
+| `versions/label/` | The career as shipping paperwork: a shipping-label hero (Nagpur to Atlanta), job folders, a packing slip that adds up the results, a "What I do" bill of lading, a live service-level calculator, a cover letter, and the back of the label as the footer. |
 | `versions/route/` | The career drawn as a supply route in a sticky sidebar. |
 | `scripts/use-version.sh` | Chooses which version `site/` hosts. |
 
